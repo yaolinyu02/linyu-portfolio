@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>姚林雨 · Linyu Yao — 个人作品集</title>
+<meta name="description" content="姚林雨独立设计与开发的九个作品。体验物流调度、教师排课、饮食记录、声呐游戏和交互场景。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath stroke='%23ff4923' stroke-width='8' d='M24 1v46M1 24h46M8 8l32 32M40 8L8 40'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="star" viewBox="0 0 100 100"><path stroke="currentColor" stroke-width="16" d="M50 1v98M1 50h98M15.35 15.35l69.3 69.3M84.65 15.35l-69.3 69.3"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5 19 12 8 19Z"/></symbol>
+</svg>
+<div class="wrap">
+<header><a class="brand" href="#"><svg viewBox="0 0 62 44" width="44" aria-hidden="true"><path fill="currentColor" d="M0 2h14l7.1 13.5L29.3 2h14L26 29v13H13V29zm46 0h12L39.5 31H62l-6.8 11H29V29Z"/></svg>姚林雨</a>
+<nav><a href="#work" class="on">作品集</a><a href="#about">关于我</a><button id="theme" aria-label="切换深浅配色" title="切换深浅配色"><svg width="23" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" stroke="currentColor" fill="none" stroke-width="1.6"/><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0 0 19Z"/></svg></button></nav></header>
+<main>
+<section class="hero"><h1>Linyu Yao<svg aria-hidden="true"><use href="#star"/></svg></h1>
+<div><h2>AI 产品设计与独立开发</h2><p>我用 AI 和代码解决工作与生活里的难题，也做游戏，搭建想象中的世界。</p></div></section>
+<section id="work" aria-label="作品集">
+<div class="toolbar"><div id="filters"></div><div class="views"><button aria-label="画廊视图" title="画廊视图" aria-pressed="true"><svg width="20" viewBox="0 0 20 20"><path fill="currentColor" d="M1 1h7.5v7.5H1zm10.5 0H19v7.5h-7.5zM1 11.5h7.5V19H1zm10.5 0H19V19h-7.5z"/></svg></button><button aria-label="列表视图" title="列表视图" aria-pressed="false"><svg width="20" viewBox="0 0 20 20"><path stroke="currentColor" stroke-width="2.2" d="M0 3h20M0 10h20M0 17h20"/></svg></button></div></div>
+<div id="gallery"></div>
+</section>
+<section id="about"><h2><svg><use href="#star"/></svg>关于我</h2><div><p>管理科学与工程专业硕士在读，具备较强的逻辑分析、需求洞察与问题解决能力。</p><p>拥有物流调度系统及教育数字化产品的实践经验，能够从真实业务需求出发，完成流程梳理、功能设计、AI辅助开发及测试验证；具备产品商业化意识，曾自主开发并向实际客户销售产品，积累了从需求发现、产品落地到市场验证的实践经验。</p><p>学习能力强，具备良好的沟通协作能力和执行力，对AI产品、企业数字化及供应链管理有浓厚兴趣。</p></div></section>
+</main><footer>© 2026 Linyu Yao<a href="#">回到顶部</a></footer>
+</div>
+<dialog aria-labelledby="name"><div class="sheet"><div class="row"><span id="tag"></span><button id="close" aria-label="关闭" autofocus>×</button></div><h2 id="name"></h2><p id="desc"></p><div class="row demohead"><strong>互动演示</strong><button id="reset">重新体验</button></div><div id="demo"></div><p id="note"></p></div></dialog>
+<script src="projects.js"></script><script src="demo.js"></script><script src="app.js"></script>
+</body></html>

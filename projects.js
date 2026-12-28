@@ -1,7 +1,14 @@
 // 填写公开体验地址即可替换站内演示入口。空字符串表示保留演示。
 const links = {
-  route:'', echo:'', school:'', diet:'https://yaolinyu02.github.io/yulin-diet/index.html',
-  tank:'', life:'', invest:'', rush:'', rain:''
+  route: 'https://yaolinyu02.github.io/LuHeng-Logistics/',
+  echo: 'https://yaolinyu02.github.io/abyssal-echo/',
+  school: 'https://yaolinyu02.github.io/KeBiaoTong/',
+  diet: 'https://yaolinyu02.github.io/yulin-diet/',
+  tank: 'https://yaolinyu02.github.io/CyberAquarium/',
+  rush: 'https://yaolinyu02.github.io/abyss-rush/',
+  life: '',
+  invest: '',
+  rain: ''
 };
 const groups=['全部','业务系统','实用工具','互动游戏','创意实验'];
 const works=[
@@ -9,7 +16,7 @@ const works=[
  ['echo',3,'盲渊','声呐探索游戏','发出声呐，记住两颗回声石的位置。点击相邻格移动，在氧气耗尽前带着它们回到中心信标。','单关试玩。每次移动消耗 1 点氧气，每次探测消耗 2 点。'],
  ['school',1,'课表通','教师排课系统','挑选一条课程需求，点击空档排课，或让系统自动匹配老师的空闲时间。试试两门课选同一个时段会怎样。','示例课表，仅供体验。正式版在机构内部署。'],
  ['diet',2,'雨林饮食日账','健身饮食记录','记录三餐、训练和体重变化，按当天目标规划下一餐。',''],
- ['tank',3,'赛博鱼缸','水族经营游戏','喂养鱼群，等小鱼长大后卖出，用收入扩充鱼群。','简化经营演示，关闭后重置。'],
+ ['tank',3,'赛博鱼缸','一方水境','喂养鱼群，等小鱼长大后卖出，用收入扩充鱼群。','简化经营演示，关闭后重置。'],
  ['life',4,'平行人生档案馆','AI 叙事实验','如果当年做了另一种选择，今天的生活会怎样？在时间线上插入一次机缘，再回去看看另一条路。','此处使用预写的故事分支，原作由 AI 推演。'],
  ['invest',2,'假设实验室','投资模拟器','调整每月投入、年限和假设年收益率，对比累计投入与模拟资产。','按月末投入、固定年有效收益率计算，仅作数学演示。原作支持历史行情和多路径模拟。'],
  ['rush',3,'深海暴走','街机射击游戏','点击游来的敌人进行拦截。击中 8 个目标即可通关，漏掉 3 个则挑战结束。','独立制作的单局挑战，取材自原作的狩猎玩法。'],
